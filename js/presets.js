@@ -821,6 +821,42 @@
       },
       recipe: { wb: 'Tageslicht', exposure: '-1/3 EV', grain: 'Schwach', note: 'Herbst, Berge, Landschaft bei Sonne und Gegenlicht. Eher knapp belichten, die Lichter bleiben dann sauber.' },
     },
+    {
+      id: 'cabinevening', name: 'Hüttenabend', file: 'HUETTE', group: EDIT,
+      desc: 'Abend in der Berghütte: warmes Bernstein, tiefe braune Schatten, gedämpfte Farben, leicht matt.',
+      params: {
+        exposure: -0.7, temp: 28, tint: 4, contrast: 18, highlights: -35, shadows: -25, fade: 5, saturation: -15, vibrance: -5, skinProtect: 30, skinGold: 25,
+        splitShadowHue: 50, splitShadowAmt: 38, splitMidHue: 62, splitMidAmt: 20, splitHighHue: 72, splitHighAmt: 35,
+        hsl: {
+          red: { s: -5 }, orange: { s: 10 }, yellow: { h: -12, s: -10 }, green: { h: -25, s: -45, l: -20 }, aqua: { s: -50 }, blue: { s: -55, l: -15 }, purple: { s: -40 }, magenta: { s: -30 },
+        },
+      },
+      recipe: { wb: 'Tageslicht', exposure: '0 EV', grain: 'Schwach', note: 'Innenräume abends mit Lampen- und Kerzenlicht, Holz, Stoffe. Weißabgleich auf Tageslicht lassen, damit das warme Licht warm bleibt.' },
+    },
+    {
+      id: 'alpinemorning', name: 'Bergmorgen', file: 'BERGMO', group: EDIT,
+      desc: 'Ruhige Berglandschaft: gedämpftes Olivgrün, zurückgenommenes Blau, weiche Lichter, filmische Tiefe.',
+      params: {
+        exposure: -0.35, temp: 6, contrast: 12, highlights: -35, shadows: -8, fade: 6, whiteMatte: 5, saturation: -18, skinProtect: 30, skinGold: 15,
+        splitShadowHue: 105, splitShadowAmt: 18, splitHighHue: 80, splitHighAmt: 8,
+        hsl: {
+          orange: { s: -5 }, yellow: { h: -12, s: -15, l: -8 }, green: { h: -18, s: -25, l: -18 }, aqua: { s: -35, l: -5 }, blue: { s: -40, l: -5 }, purple: { s: -30 }, magenta: { s: -20 },
+        },
+      },
+      recipe: { wb: 'Tageslicht', exposure: '-1/3 EV', grain: 'Schwach', note: 'Landschaft, Almen, Wald, Ausblick aus dem Fenster. Bei Morgen- und Abendlicht am schönsten.' },
+    },
+    {
+      id: 'chaletlight', name: 'Landhaus hell', file: 'LANDHS', group: EDIT,
+      desc: 'Helle Räume im Landhausstil: warmes Leinen-Beige, ruhiges Holz, weiche Schatten, zurückhaltende Farben.',
+      params: {
+        exposure: 0.25, temp: 16, contrast: -5, highlights: -25, shadows: 15, fade: 4, saturation: -16, skinProtect: 35, skinGold: 20,
+        splitShadowHue: 65, splitShadowAmt: 18, splitHighHue: 75, splitHighAmt: 12,
+        hsl: {
+          orange: { s: 5, l: 3 }, yellow: { h: -8, s: -15 }, green: { h: -15, s: -35 }, aqua: { s: -40 }, blue: { s: -40 }, purple: { s: -30 }, magenta: { s: -20 },
+        },
+      },
+      recipe: { exposure: '+1/3 EV', grain: 'Aus', note: 'Wohnräume bei Fensterlicht, Küche, Schlafzimmer, Details. Gern etwas reichlicher belichten.' },
+    },
   ];
 
   // Englische Texte je Look (Sprachumschaltung).
@@ -899,6 +935,9 @@
     redcyan: {"name": "Red & Cyan", "desc": "High-contrast neon night: near-black navy shadows, rich red and glowing cyan.", "note": "Busy streets with neon signs. Protect the highlights, blacks may be deep."},
     tealrain: {"name": "Teal Rain", "desc": "Rainy night in muted teal and turquoise, matte shadows, warm accents in lights and signs.", "note": "Rain, wet streets, big city at night. Looks calm and filmic rather than loud."},
     autumnslide: {"name": "Autumn Slide", "desc": "Punchy slide look: glowing orange and gold, deep sky blue, rich, almost black shadows.", "note": "Autumn, mountains, landscape in sunshine and backlight. Rather expose a little less; the highlights stay clean."},
+    cabinevening: {"name": "Cabin Evening", "desc": "Evening in a mountain cabin: warm amber, deep brown shadows, muted colours, slightly matte.", "note": "Interiors in the evening with lamp and candle light, wood, fabrics. Keep white balance on daylight so the warm light stays warm."},
+    alpinemorning: {"name": "Alpine Morning", "desc": "Calm mountain landscape: muted olive green, restrained blue, soft highlights, filmic depth.", "note": "Landscape, alpine pastures, forest, views from the window. Most beautiful in morning and evening light."},
+    chaletlight: {"name": "Chalet Light", "desc": "Bright rooms in country style: warm linen beige, calm wood, soft shadows, restrained colours.", "note": "Living spaces in window light, kitchen, bedroom, details. Feel free to expose a little brighter."},
   };
   const GROUP_EN = {"Basis": "Basics", "Kamera-Klassiker": "Camera Classics", "Farbnegativ": "Color Negative", "Dia & Kräftig": "Slide & Punchy", "Kino": "Cinema", "Beliebte Stile": "Popular Styles", "Editorial": "Editorial", "Nacht": "Night", "Schwarzweiß": "Black & White"};
 
